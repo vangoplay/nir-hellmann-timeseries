@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and generated experiment outputs (not versioned)
+data/
+output/
+processed_data/
+results/
+*.sqlite
+*.sqlite3
+*.db
+*.joblib
+*.pkl
+*.log
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
