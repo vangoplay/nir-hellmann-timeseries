@@ -18,6 +18,7 @@ code/
   train_lr.py                             # базовая линейная регрессия
   run_sensor_diameter_combinations.py     # общие функции перебора датчиков и диаметров
   run_sensor_diameter_control.py          # контролируемое сравнение 1–4 датчиков
+  plot_sensor_diameter_control.py         # четыре графика MAE в зависимости от диаметра
   run_lofo.py                             # исключение целого уровня m_H
   run_leave_one_feature_out_lr.py         # исключение признаков линейной регрессии
   run_leave_one_source_out.py             # исключение исходного временного ряда
@@ -154,7 +155,7 @@ python code/run_leave_one_feature_out_lr.py \
   --output-dir output/results/leave_one_feature_out/dataset2
 ```
 
-Скрипт `run_sensor_diameter_control.py` выполняет несколько повторов и сохраняет результаты в SQLite и CSV. Полный эксперимент может занимать значительное время. Перед полным запуском параметры можно посмотреть командой `python code/run_sensor_diameter_control.py --help`.
+Скрипт `run_sensor_diameter_control.py` выполняет несколько повторов и сохраняет результаты в SQLite и CSV. Полный эксперимент может занимать значительное время. Перед полным запуском параметры можно посмотреть командой `python code/run_sensor_diameter_control.py --help`. Четыре графика зависимости MAE от диаметра для Dataset 1/2 и линейной регрессии/XGBoost строятся командой `python code/plot_sensor_diameter_control.py output/results/control_equal_n_5repeats/control_all_results.csv`.
 
 ## Воспроизводимость и версия
 
